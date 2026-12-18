@@ -39,7 +39,7 @@ In the algebra of Moufang and inverse loops, forcing strict constraints reduces 
 
 > **Note on Terminology / 用語に関する注記:**  
 > This whitepaper does not use physical or dynamical concepts such as "breaking," "collision," or "spontaneous symmetry breaking." The appearance of $G_2$ and its axis-stabilized subgroup $SU(3)$ represents an algebraic cross-section resulting from **degeneration via over-restriction and slicing** under $P_1 + P_2 = 1$ and the discrete cyclic frame rate $C_n$, accompanied by the rounding/apoptosis of redundant degrees of freedom.  
-> 本白書では「破壊」「衝突」「対称性の破れ」といった物理的・力学的な概念を採用しない。$G_2$ およびその1軸固定部分群 $SU(3)$ の出現は、直交射影 $P_1 + P_2 = 1$ および離散周期 $C_n$ のもとで全体の代数構造に**過度な制限・切り出しを課した結果として生じる「縮退（退化）」**および不要な自由度の丸め込み（境界アポトーシス）の断面である。
+> 本白書では「破壊」「衝突」「対称性の破れ」といった物理的・力学的な概念を採用しない。 $G_2$  およびその1軸固定部分群 $SU(3)$ の出現は、直交射影 $P_1 + P_2 = 1$ および離散周期 $C_n$ のもとで全体の代数構造に **過度な制限・切り出しを課した結果として生じる「縮退（退化）」** および不要な自由度の丸め込み（境界アポトーシス）の断面である。
 
 ---
 
