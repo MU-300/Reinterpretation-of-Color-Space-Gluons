@@ -58,10 +58,11 @@ A map (monotopy) $`\gamma `$ forming an isotopy $` (\alpha, \beta \mid \gamma) `
 
 $$(xy)^\gamma = (x^\gamma b) \cdot (a y^\gamma)$$
 
-* **When $`(b, a) = (1, 1) `$ : ** The map reduces to a strict**automorphism** fixing the identity $` 1 `$, corresponding to the 14-dimensional group $` G_2`$ for the octonions. 
-   $`(b, a) = (1, 1) `$ **のとき： ** 基準点 $` 1 `$ を固定する狭義の**自己同型（automorphism）** となり、八元数では14次元の $` G_2`$ に対応する。
-* **When $`(b, a) \neq (1, 1) `$ : ** Allowing $` (b, a) `$ grants the freedom to shift/twist the identity $` 1 `$. Transitivity of this monotopy over all elements is equivalent to the**Moufang identity ( $` zx \cdot yz = z(xy)z`$ )**. 
-   $`(b, a) \neq (1, 1) `$ **を許すとき： ** 単位元 $` 1 `$ を動かす自由度（ひねり）を備えた**モノトピー ** となり、すべての元への推移性が**モゥファン恒等式（ $` zx \cdot yz = z(xy)z`$ ）** によって空間全体で成立する。
+* When $`(b, a) = (1, 1) `$ : The map reduces to a strict **automorphism** fixing the identity $` 1 `$, corresponding to the 14-dimensional group $` G_2`$ for the octonions. 
+* $`(b, a) = (1, 1) `$ のとき：基準点 $` 1 `$ を固定する狭義の **自己同型（automorphism）** となり、八元数では14次元の $` G_2`$ に対応する。
+ 
+* When $`(b, a) \neq (1, 1) `$ :  Allowing $` (b, a) `$ grants the freedom to shift/twist the identity $` 1 `$. Transitivity of this monotopy over all elements is equivalent to the **Moufang identity ( $` zx \cdot yz = z(xy)z`$ )**. 
+* $`(b, a) \neq (1, 1) `$  を許すとき： 単位元 $` 1 `$ を動かす自由度（ひねり）を備えた  **モノトピー**  となり、すべての元への推移性が  **モゥファン恒等式（ $` zx \cdot yz = z(xy)z`$ ）**  によって空間全体で成立する。
 
 > **Core Thesis / 【本ノートの着眼点】** 
 > The historical reluctance toward octonions as "lacking symmetry" stems from viewing them solely through strict automorphisms under the constraints of **metric and associativity (matrix multiplication) **. Intrinsically, octonions harbor a** higher, metric-free symmetry (monotopy)**. 
