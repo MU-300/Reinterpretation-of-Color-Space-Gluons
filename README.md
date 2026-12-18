@@ -1,57 +1,90 @@
-# 計量に依存しない対称性（$xyz=1$・モノトピー）とカラー空間・グルーオンの再解釈
+# Metric-Free Symmetry ($xyz = 1$, Monotopy) and a Reinterpretation of Color Charge Space ($SU(3)$ Color Symmetry) & Gluons
+# 計量に依存しない対称性（$xyz = 1$・モノトピー）と色荷空間（$SU(3)$ カラー対称性）・グルーオンの再解釈
 
 **Author:** Moriaki Mizuno (MU-300)  
 **License:** CC0 1.0 Universal (Public Domain Dedication)
 
 ---
 
-## 1. 概要（Summary）
-計量（長さや角度）や結合法則を仮定せず、逆元性のみを課した**インバース・ループ（inverse loop）**の代数構造から、$xyz = 1$ の基本六つ組（hexad）および**モノトピー（monotopy）とコンパニオン（companion）**による対称性が導かれる。
+## Abstract
 
-本ノートは、この純粋に代数的な対称性の帰結として、現代素粒子論（標準模型）におけるカラー空間 $SU(3)$ とグルーオンを対比・再解釈したものである。
+In the algebra of Moufang and inverse loops, forcing strict constraints reduces the full symmetry of monotopies through successive degenerations: fixing companion pairs $(b, a) = (1, 1)$ yields the 14-dimensional automorphism group $G_2$, and fixing one imaginary axis further yields the 8-dimensional color symmetry group $SU(3)$. At the core, $xy = z$ reduces to the triplex form $xyz = 1$, forming an $S_3$-symmetric hexad that requires no associativity or human-defined metric. By introducing monotopies with companion pairs $(b, a)$ via $(xy)^\gamma = (x^\gamma b)(a y^\gamma)$, symmetry extends beyond strict automorphisms ($G_2$) to a transitive symmetry governed by the Moufang identity ($zx \cdot yz = z(xy)z$). Within this framework, the color charge space $SU(3)$ is not an isolated structure but a cross-section of $G_2$. Consequently, the 8 gluons of the Standard Model need not be viewed as ad-hoc mediating particles; rather, they correspond to the 8 degrees of freedom of rotational/phase transitions within the $SU(3)$ cross-section, observed experimentally as energy jets (e.g., 3-jet events) rather than 8 individually isolated gauge elements.
+
+### 要旨
+
+モゥファン・ループおよびインバース・ループの代数において、厳格な制約を外から課す操作は、モノトピーが持つ本来の広い対称性を段階的に縮退させる。コンパニオンの組を $(b, a) = (1, 1)$ に固定すると14次元の自己同型群 $G_2$ が得られ、さらに1本の虚数軸を固定すると8次元のカラー対称性 $SU(3)$ が切り出される。その核心では、関係式 $xy = z$ が3重形式 $xyz = 1$ へと還元され、結合法則や人間が定義した計量を一切必要としない $S_3$ 対称な基本六つ組（hexad）を形成する。さらにコンパニオン $(b, a)$ を伴うモノトピー $(xy)^\gamma = (x^\gamma b)(a y^\gamma)$ を導入することで、対称性は狭義の自己同型（$G_2$）を超え、モゥファン恒等式（$zx \cdot yz = z(xy)z$）に支配された推移的な対称性へと拡張される。この枠組みにおいて、色荷空間（$SU(3)$ カラー対称性）は孤立した構造ではなく、$G_2$ の一つの断面である。したがって、標準模型における8個のグルーオンは後付けの媒介粒子として捉える必要はなく、$SU(3)$ 断面内の8次元分の回転・位相遷移の自由度に対応し、実験上も個別に分離された8種類のゲージ素子ではなくエネルギーの束（3ジェット事象等）として観測されていると再解釈される。
 
 ---
 
-## 2. 計量から解放された対称性
+## 1. Successive Degeneration of Dimension and Structure via Projection / 切り出しによる次元・構造の縮退
 
-1. **インバース・ループと基本六つ組（hexad）**
-   逆元写像を $x^{\dashv}$ とすると、基本関係式 $xy = z$（2重形式 / duplex form）は $z \to z^{\dashv}$ の置き換えによって **$xyz = 1$（3重形式 / triplex form）** へと変換され、結合法則なしでも括弧が不要になる。
-   * 正の巡回：$xyz = 1,\ yzx = 1,\ zxy = 1$
-   * 逆元の巡回：$z^{\dashv}y^{\dashv}x^{\dashv} = 1,\ x^{\dashv}z^{\dashv}y^{\dashv} = 1,\ y^{\dashv}x^{\dashv}z^{\dashv} = 1$
+The intrinsic symmetry of inverse loops (octonions) encompasses a broad class of monotopies (and isotopies) that allow "twists" via companion pairs $(b, a) \neq (1, 1)$. However, when specific conditions are forcibly extracted due to observational or theoretical conventions (such as imposing a metric, associativity, or a fixed identity), underlying degrees of freedom are stripped away, causing dimensions and structures to degenerate step by step:
 
-   これら6つの式は、左右からの逆元作用および全体の反転（$\dashv$）からなる対称群 $S_3$ によって互いに結ばれており、**「6つの姿に分裂して見えるが、対称性で割ればただ1つの閉じた関係（1点）」**として捉えることができる。
+本来のインバース・ループ（八元数）の対称性は、コンパニオン $(b, a) \neq (1, 1)$ という「ひねり」の自由度を含んだ、モノトピー（およびイソトピー）による広い対称性を持っている。しかし、観測や理論の都合（計量や結合法則、あるいは基準点の固定）によって全体から特定の条件を無理やり切り出した瞬間、背後にあった自由度が削ぎ落とされ、次のように次元と構造が段階的に縮退する。
 
-2. **モノトピーとコンパニオン $(b, a)$ による「ひねり」の許容**
-   イソトピー $(\alpha, \beta \mid \gamma)$ を構成する写像（モノトピー）$\gamma$ は、コンパニオンと呼ばれる一組のループ元 $(b, a)$ を用いて次式で特徴づけられる。
-   $$(xy)^\gamma = (x^\gamma b) \cdot (a y^\gamma)$$
-   * **$(b, a) = (1, 1)$ のとき：** 基準点 $1$ を固定する狭義の**自己同型（automorphism）**となり、八元数では14次元の $G_2$ に対応する。
-   * **$(b, a) \neq (1, 1)$ を許すとき：** 単位元 $1$ を動かす自由度（ひねり）を備えた**モノトピー**となり、すべての元への推移性（モゥファン恒等式 $zx \cdot yz = z(xy)z$）を通じて、$\mathrm{Spin}_8$（28次元・トリアリティ）へと開く。
+$$\text{Full Monotopies (with twists / ひねり有)} \xrightarrow{(b,a)=(1,1)} G_2\text{ (14-dim: Automorphisms / 自己同型)} \xrightarrow{\text{1 axis fixed / 1軸固定}} SU(3)\text{ (8-dim: Color Charge Space / 色荷空間)}$$
 
-   八元数が「対称性がない」と敬遠されてきた背景は、計量と結合法則（行列積）に縛られた視点から自己同型のみを見ていたためであり、本質的には計量に依存しない高次の対称性（モノトピー）を内蔵している。
-> **【本ノートの着眼点】**  
+* **Full Monotopies $\to$ 14-dim ($G_2$):** Forcing the constraint $(b, a) = (1, 1)$ so that the identity element $1$ remains strictly fixed extracts only automorphisms. The moment this extraction is performed, the twisting degrees of freedom disappear, degenerating the symmetry into the 14-dimensional group $G_2$.  
+  **モノトピー全体 $\to$ 14次元（$G_2$）：** 「基準点 $1$ を一切動かさない（$(b, a) = (1, 1)$）」という制限を外から課して自己同型だけを取り出した瞬間、ひねりの自由度が失われ、14次元の $G_2$ へと縮退する。
+* **14-dim $\to$ 8-dim ($G_2 \to SU(3)$):** Further fixing one imaginary unit (reference axis) within $G_2$ leaves only the stabilizer subgroup rotating the remaining 6-dimensional subspace, exposing the even narrower cross-section of the 8-dimensional color charge space $SU(3)$.  
+  **14次元 $\to$ 8次元（$G_2 \to SU(3)$）：** さらに $G_2$ の中で1本の虚数単位（基準軸）を固定して取り出すと、残りの6次元空間を回す安定化部分群として、8次元の色荷空間 $SU(3)$ というさらに狭い断面しか見えなくなる。
+
+This note reinterprets the algebraic structure of metric-free symmetry, the color charge space ($SU(3)$ color symmetry), and gluons in the Standard Model from this perspective of **degeneration caused by excessive restriction and extraction**.
+
+本ノートは、この**「過度な制限・切り出しによる縮退」**という視点から、計量に依存しない対称性の代数構造と、標準模型における色荷空間（$SU(3)$ カラー対称性）およびグルーオンを再解釈したものである。
+
+---
+
+## 2. Metric-Free Algebraic Symmetry / 計量から解放された対称性
+
+### 2.1 Inverse Loops and the Basic Hexad / インバース・ループと基本六つ組（hexad）
+
+Denoting the inverse map by $x^{\dashv}$, the duplex relation $xy = z$ transforms via $z \to z^{\dashv}$ into the **triplex form $xyz = 1$**, which requires no parentheses even in the absence of associativity:
+
+逆元写像を $x^{\dashv}$ とすると、基本関係式 $xy = z$（2重形式 / duplex form）は $z \to z^{\dashv}$ の置き換えによって **$xyz = 1$（3重形式 / triplex form）** へと変換され、結合法則なしでも括弧が不要になる。
+
+* Positive cyclic permutations / 正の巡回: $xyz = 1,\ yzx = 1,\ zxy = 1$
+* Inverse cyclic permutations / 逆元の巡回: $z^{\dashv}y^{\dashv}x^{\dashv} = 1,\ x^{\dashv}z^{\dashv}y^{\dashv} = 1,\ y^{\dashv}x^{\dashv}z^{\dashv} = 1$
+
+These six equations are connected by the symmetric group $S_3$ generated by inverse actions and global reversal ($\dashv$). Although they appear split into six forms, quotienting by this symmetry reveals **a single closed relation (one point)**.
+
+これら6つの式は、左右からの逆元作用および全体の反転（$\dashv$）からなる対称群 $S_3$ によって互いに結ばれており、**「6つの姿に分裂して見えるが、対称性で割ればただ1つの閉じた関係（1点）」**として捉えることができる。
+
+### 2.2 Monotopies and Twists via Companion Pairs $(b, a)$ / モノトピーとコンパニオン $(b, a)$ による「ひねり」の許容
+
+A map (monotopy) $\gamma$ forming an isotopy $(\alpha, \beta \mid \gamma)$ is characterized by a companion pair $(b, a)$ of loop elements as:
+
+イソトピー $(\alpha, \beta \mid \gamma)$ を構成する写像（モノトピー）$\gamma$ は、コンパニオンと呼ばれる一組のループ元 $(b, a)$ を用いて次式で特徴づけられる。
+
+$$(xy)^\gamma = (x^\gamma b) \cdot (a y^\gamma)$$
+
+* **When $(b, a) = (1, 1)$:** The map reduces to a strict **automorphism** fixing the identity $1$, corresponding to the 14-dimensional group $G_2$ for the octonions.  
+  **$(b, a) = (1, 1)$ のとき：** 基準点 $1$ を固定する狭義の**自己同型（automorphism）**となり、八元数では14次元の $G_2$ に対応する。
+* **When $(b, a) \neq (1, 1)$:** Allowing $(b, a)$ grants the freedom to shift/twist the identity $1$. Transitivity of this monotopy over all elements is equivalent to the **Moufang identity ($zx \cdot yz = z(xy)z$)**.  
+  **$(b, a) \neq (1, 1)$ を許すとき：** 単位元 $1$ を動かす自由度（ひねり）を備えた**モノトピー**となり、すべての元への推移性が**モゥファン恒等式（$zx \cdot yz = z(xy)z$）**によって空間全体で成立する。
+
+> **Core Thesis / 【本ノートの着眼点】**  
+> The historical reluctance toward octonions as "lacking symmetry" stems from viewing them solely through strict automorphisms under the constraints of **metric and associativity (matrix multiplication)**. Intrinsically, octonions harbor a **higher, metric-free symmetry (monotopy)**.  
 > 八元数が「対称性がない」と敬遠されてきた背景は、**計量と結合法則（行列積）に縛られた視点から自己同型のみを見ていた**ためであり、本質的には**計量に依存しない高次の対称性（モノトピー）を内蔵している**。
 
 ---
 
-## 3. 標準模型におけるカラー空間とグルーオンの再解釈
+## 3. Reinterpretation of Color Charge Space ($SU(3)$) and Gluons in the Standard Model / 標準模型における色荷空間（$SU(3)$ カラー対称性）とグルーオンの再解釈
 
-以上の代数構造から眺めると、標準模型の記述は低エネルギー観測・計算（摂動論）のためのボトムアップな分離として位置づけられる。
+Viewed from this structure of degeneration via extraction, the formulation of the Standard Model stands as a bottom-up separation tailored for low-energy observations and perturbative calculations.
 
-1. **カラー空間 $SU(3)$ は単独では成立しない**
+以上の「切り出しによる縮退」という構造から眺めると、標準模型の記述は低エネルギー観測・計算（摂動論）のためのボトムアップな分離として位置づけられる。
+
+1. **Color Charge Space ($SU(3)$) Cannot Stand Alone / 色荷空間 $SU(3)$ は単独では成立しない**  
+   Within the octonionic framework, $SU(3)$ is merely a stabilizer subgroup (a cross-section) extracted by fixing a single imaginary axis within $G_2$. The closure $xyz = 1$ (color-neutral singlet closure) does not stand independently apart from its 6-fold $S_3$ symmetry and the broader algebraic structure behind it.  
    八元数の枠組みにおいて $SU(3)$ は、自己同型群 $G_2$ の中で1本の虚数単位（基準軸）を固定して初めて切り出される安定化部分群（断面）である。$xyz = 1$ の閉じ（無色への閉包）は、6変化（$S_3$）および背後の全体構造と切り離して単独で成立するものではない。
 
-2. **「グルーオン（8個）」は後付けの媒介粒子ではなく断面上の自由度である**
+2. **The 8 Gluons Are Degrees of Freedom on the Cross-Section, Not Ad-Hoc Mediating Particles / 「グルーオン（8個）」は後付けの媒介粒子ではなく断面上の自由度である**  
+   Because the Standard Model posits isolated particles (quarks) inside a metric spacetime from the outset, it introduces **mediating fields (gluons) ex post facto** to account for color changes and binding.  
    標準模型では、孤立した粒子（クォーク）と計量時空を先に置いたため、色の変化や結合の理由として**後付けで媒介場（グルーオン）**を導入している。
-   * しかし、$xyz = 1$ とひねり $(b, a)$ を内蔵した本体系においては、粒子を結びつける外付けの接着剤は原理的に不要である。
-   * 実験室（PETRAの3ジェット事象等）で観測されたのは「個別に分離された8種類のグルーオン素子」ではなく、**3方向へ展開されたエネルギーの束（ジェット）**および結合定数のスケール変化である。
-   * したがって「8個のグルーオン」の実体は、独立した8種の素子ではなく、$G_2$ の1軸固定によって生じた **$SU(3)$ 断面における8次元分の回転・置換の自由度（$\dim SU(3) = 3^2 - 1 = 8$）** がエネルギー分布として観測されたものである。
-
----
-
-## English Abstract (for Repository README / Index)
-
-**Metric-Free Symmetry ($xyz = 1$, Monotopy) and a Reinterpretation of Color Space & Gluons**
-
-In the algebra of Moufang and inverse loops, the relation $xy = z$ reduces to the triplex form $xyz = 1$, forming an $S_3$-symmetric hexad that requires no associativity or human-defined metric. By introducing monotopies with companion pairs $(b, a)$ via $(xy)^\gamma = (x^\gamma b)(a y^\gamma)$, symmetry extends beyond strict automorphisms ($G_2$, where $(b,a)=(1,1)$) to triality ($\mathrm{Spin}_8$).
-
-Within this framework, color space $SU(3)$ is not an isolated structure but a cross-section of $G_2$ obtained by fixing one imaginary axis. Consequently, the 8 gluons of the Standard Model need not be viewed as ad-hoc mediating particles; rather, they correspond to the 8 degrees of freedom of rotational/phase transitions within the $SU(3)$ cross-section, observed experimentally as energy jets (e.g., 3-jet events) rather than 8 individually isolated gauge elements.
+   * In a framework built intrinsically on $xyz = 1$ and twists $(b, a)$, no external "glue" particle is required in principle.  
+     しかし、$xyz = 1$ とひねり $(b, a)$ を内蔵した本体系においては、粒子を結びつける外付けの接着剤は原理的に不要である。
+   * What collider experiments (such as PETRA's 3-jet events) actually observed were not 8 individually isolated gluon elements, but **collimated bursts of energy (jets) directed in three ways** and the running of the coupling constant.  
+     実験室（PETRAの3ジェット事象等）で観測されたのは「個別に分離された8種類のグルーオン素子」ではなく、**3方向へ展開されたエネルギーの束（ジェット）**および結合定数のスケール変化である。
+   * Therefore, the "8 gluons" are not 8 independent particle species, but the **8 rotational and permutational degrees of freedom within the $SU(3)$ cross-section ($\dim SU(3) = 3^2 - 1 = 8$)** generated by fixing one axis of $G_2$, manifesting observationally as energy distributions.  
+     したがって「8個のグルーオン」の実体は、独立した8種の素子ではなく、$G_2$ の1軸固定によって生じた **$SU(3)$ 断面における8次元分の回転・置換の自由度（$\dim SU(3) = 3^2 - 1 = 8$）** がエネルギー分布として観測されたものである。
