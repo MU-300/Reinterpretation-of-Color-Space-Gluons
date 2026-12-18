@@ -37,6 +37,10 @@ In the algebra of Moufang and inverse loops, forcing strict constraints reduces 
 
 モゥファン・ループおよびインバース・ループの代数において、厳格な制約を外から課す操作は、モノトピーが持つ本来の広い対称性を段階的に縮退させる。コンパニオンの組を $`(b, a) = (1, 1) `$ に固定すると14次元の自己同型群 $` G_2 `$ が得られ、さらに1本の虚数軸を固定すると8次元のカラー対称性 $` SU(3) `$ が切り出される。その核心では、関係式 $` xy = z `$ が3重形式 $` xyz = 1 `$ へと還元され、結合法則や人間が定義した計量を一切必要としない $` S_3 `$ 対称な基本六つ組（hexad）を形成する。さらにコンパニオン $` (b, a) `$ を伴うモノトピー $` (xy)^\gamma = (x^\gamma b)(a y^\gamma) `$ を導入することで、対称性は狭義の自己同型（$` G_2 `$ ）を超え、モゥファン恒等式（$` zx \cdot yz = z(xy)z `$ ）に支配された推移的な対称性へと拡張される。この枠組みにおいて、色荷空間（$` SU(3) `$ カラー対称性）は孤立した構造ではなく、$` G_2 `$ の一つの断面である。したがって、標準模型における8個のグルーオンは後付けの媒介粒子として捉える必要はなく、$` SU(3)`$ 断面内の8次元分の回転・位相遷移の自由度に対応し、実験上も個別に分離された8種類のゲージ素子ではなくエネルギーの束（3ジェット事象等）として観測されていると再解釈される。
 
+> **Note on Terminology / 用語に関する注記:**  
+> This whitepaper does not use physical or dynamical concepts such as "breaking," "collision," or "spontaneous symmetry breaking." The appearance of $G_2$ and its axis-stabilized subgroup $SU(3)$ represents an algebraic cross-section resulting from **degeneration via over-restriction and slicing** under $P_1 + P_2 = 1$ and the discrete cyclic frame rate $C_n$, accompanied by the rounding/apoptosis of redundant degrees of freedom.  
+> 本白書では「破壊」「衝突」「対称性の破れ」といった物理的・力学的な概念を採用しない。$G_2$ およびその1軸固定部分群 $SU(3)$ の出現は、直交射影 $P_1 + P_2 = 1$ および離散周期 $C_n$ のもとで全体の代数構造に**過度な制限・切り出しを課した結果として生じる「縮退（退化）」**および不要な自由度の丸め込み（境界アポトーシス）の断面である。
+
 ---
 
 ## 1. Successive Degeneration of Dimension and Structure via Projection / 切り出しによる次元・構造の縮退
